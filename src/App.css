@@ -1,0 +1,100 @@
+.inicio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  padding: 24px;
+  text-align: center;
+}
+
+.inicio h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.datos p {
+  margin: 4px 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.btn-cargar {
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  border: 2px solid #222;
+  background: #fff;
+  cursor: pointer;
+}
+
+.lista-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #e8e8e8;
+  border-bottom: 2px solid #222;
+}
+
+.lista-header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  flex: 1;
+  text-align: center;
+  padding-right: 32px;
+}
+
+.btn-volver {
+  border: none;
+  background: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.mensaje {
+  text-align: center;
+  padding: 24px;
+}
+
+.tarjeta {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #999;
+}
+
+.tarjeta img {
+  width: 100%;
+  max-width: 300px;
+  height: 100px;
+  object-fit: cover;
+  border: 2px solid #222;
+}
+
+.tarjeta p {
+  margin: 6px 0;
+}
+
+.btn-imagen {
+  position: relative;
+  display: inline-block;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.btn-imagen .icono {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.35);
+}
